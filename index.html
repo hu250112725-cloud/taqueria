@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Taquería Fuego - Los mejores tacos de la CDMX. Sabor explosivo, ingredientes premium y experiencia única.">
+    <meta name="keywords" content="tacos, taquería, comida mexicana, CDMX, tacos al pastor, asada">
+    <title>Taquería Fuego 🔥 - Sabor Explosivo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="background-animation"></div>
+    <div class="floating-icons">
+        <div class="floating-icon">🌮</div>
+        <div class="floating-icon">🔥</div>
+        <div class="floating-icon">🌶️</div>
+        <div class="floating-icon">🥑</div>
+        <div class="floating-icon">🌯</div>
+        <div class="floating-icon">🍋</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="nav">
+        <div class="logo">FUEGO 🔥</div>
+        <div class="nav-links">
+            <a href="#menu">Menú</a>
+            <a href="#about">Nosotros</a>
+            <a href="#contact">Contacto</a>
+        </div>
+        <button class="cta-nav" onclick="scrollToOrder()">Ordenar Ahora</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>SABOR EXPLOSIVO</h1>
+            <p>Tacos que encienden tus sentidos. Experiencia única. Sabor inolvidable.</p>
+            <button class="cta-button" onclick="scrollToOrder()">PRUEBA EL FUEGO 🔥</button>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="10000">0</span>
+                    <span class="stat-label">Clientes Felices</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="50000">0</span>
+                    <span class="stat-label">Tacos Servidos</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">★ Calificación</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>RAPIDEZ EXTREMA</h3>
+                <p>Tu orden lista en menos de 10 minutos. Sin esperas, solo sabor.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌶️</div>
+                <h3>INGREDIENTES PREMIUM</h3>
+                <p>Solo lo mejor. Carnes selectas, salsas artesanales y tortillas hechas a mano.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💥</div>
+                <h3>EXPERIENCIA ÚNICA</h3>
+                <p>Cada bocado es una explosión de sabor. Te garantizamos que volverás.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h3>ENTREGA RÁPIDA</h3>
+                <p>Llevamos el fuego hasta tu puerta. Delivery en toda la CDMX.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Showcase -->
+    <section class="menu-showcase" id="menu">
+        <h2 class="menu-title">NUESTROS LEGENDARIOS</h2>
+        <div class="menu-carousel">
+            <div class="menu-item">
+                <div class="menu-item-icon">🌮</div>
+                <h4>TACO INFERNO</h4>
+                <p>Pastor con habanero, piña caramelizada y salsa de la casa. Para valientes.</p>
+                <div class="spice-level">🌶️🌶️🌶️🌶️</div>
+                <div class="price">$55</div>
+                <button class="add-to-cart" onclick="addToCart('Taco Inferno', 55)">Agregar</button>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-icon">🔥</div>
+                <h4>ASADA SUPREMA</h4>
+                <p>Arrachera premium, guacamole cremoso y cebolla asada. Pura potencia.</p>
+                <div class="spice-level">🌶️🌶️</div>
+                <div class="price">$65</div>
+                <button class="add-to-cart" onclick="addToCart('Asada Suprema', 65)">Agregar</button>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-icon">⚡</div>
+                <h4>CARNITAS GOLD</h4>
+                <p>Carnitas doradas y crujientes con salsa verde explosiva. Irresistible.</p>
+                <div class="spice-level">🌶️🌶️🌶️</div>
+                <div class="price">$60</div>
+                <button class="add-to-cart" onclick="addToCart('Carnitas Gold', 60)">Agregar</button>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-icon">💥</div>
+                <h4>POLLO FUEGO</h4>
+                <p>Pollo a la parrilla con chimichurri picante. Sabor que explota.</p>
+                <div class="spice-level">🌶️🌶️</div>
+                <div class="price">$50</div>
+                <button class="add-to-cart" onclick="addToCart('Pollo Fuego', 50)">Agregar</button>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-icon">🌯</div>
+                <h4>MEGA BURRITO</h4>
+                <p>Todo lo que amas en un solo lugar. Tamaño descomunal.</p>
+                <div class="spice-level">🌶️🌶️🌶️</div>
+                <div class="price">$120</div>
+                <button class="add-to-cart" onclick="addToCart('Mega Burrito', 120)">Agregar</button>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-icon">🥙</div>
+                <h4>VEGGIE POWER</h4>
+                <p>Vegetales asados, frijoles refritos y queso fundido. Explosión verde.</p>
+                <div class="spice-level">🌶️</div>
+                <div class="price">$45</div>
+                <button class="add-to-cart" onclick="addToCart('Veggie Power', 45)">Agregar</button>
+            </div>
+        </div>
+        <div class="carousel-controls">
+            <button class="carousel-btn" onclick="scrollCarousel(-1)">‹</button>
+            <button class="carousel-btn" onclick="scrollCarousel(1)">›</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2 class="section-title">NUESTRA HISTORIA</h2>
+                <p>Desde 2015, Taquería Fuego ha sido el hogar del mejor sabor de la CDMX. Comenzamos como un pequeño puesto callejero con una misión: llevar el auténtico sabor mexicano a otro nivel.</p>
+                <p>Hoy, somos la taquería más amada de la ciudad, con recetas secretas transmitidas de generación en generación y un compromiso inquebrantable con la calidad.</p>
+                <div class="about-features">
+                    <div class="about-feature">✓ Recetas tradicionales</div>
+                    <div class="about-feature">✓ Ingredientes frescos diarios</div>
+                    <div class="about-feature">✓ Atención personalizada</div>
+                    <div class="about-feature">✓ Ambiente familiar</div>
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="image-placeholder">
+                    <span style="font-size: 10rem;">🌮</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <h2 class="section-title">LO QUE DICEN NUESTROS CLIENTES</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Los mejores tacos que he probado en mi vida. El Taco Inferno es adictivo!"</p>
+                <div class="testimonial-author">- María G.</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Calidad superior y servicio increíble. Vengo cada semana sin falta."</p>
+                <div class="testimonial-author">- Carlos R.</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"El Mega Burrito es una obra maestra. ¡100% recomendado!"</p>
+                <div class="testimonial-author">- Ana L.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta" id="order">
+        <h2>¿LISTO PARA<br>LA EXPERIENCIA?</h2>
+        <p>No esperes más. El sabor te está llamando.</p>
+        <div class="order-methods">
+            <button class="cta-button" onclick="showOrderModal()">ORDENAR ONLINE 🔥</button>
+            <button class="cta-button secondary" onclick="callPhone()">LLAMAR AHORA 📞</button>
+        </div>
+        <div class="cart-preview" id="cartPreview" style="display: none;">
+            <h3>Tu Orden</h3>
+            <div id="cartItems"></div>
+            <div class="cart-total">Total: $<span id="cartTotal">0</span></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2 class="section-title">ENCUÉNTRANOS</h2>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <div class="contact-icon">📍</div>
+                <h3>Ubicación</h3>
+                <p>Av. Sabor 420<br>Col. Centro, CDMX</p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon">📞</div>
+                <h3>Teléfono</h3>
+                <p>55-3834-8226</p>
+                <p class="small">(55-FUEGO-TACO)</p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon">🕐</div>
+                <h3>Horario</h3>
+                <p>Lunes a Domingo<br>11:00 AM - 11:00 PM</p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon">📱</div>
+                <h3>Síguenos</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">TikTok</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">FUEGO 🔥</div>
+            <p>📍 Av. Sabor 420, CDMX | 📞 55-FUEGO-TACO | 🕐 Lun-Dom 11:00-23:00</p>
+            <p style="margin-top: 1rem;">© 2025 Taquería Fuego. Preparado con 🔥 y 💛</p>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeOrderModal()">&times;</span>
+            <h2>Realiza tu Orden</h2>
+            <div id="modalCartItems"></div>
+            <div class="modal-total">Total: $<span id="modalTotal">0</span></div>
+            <form onsubmit="submitOrder(event)">
+                <input type="text" placeholder="Nombre completo" required>
+                <input type="tel" placeholder="Teléfono" required>
+                <input type="text" placeholder="Dirección de entrega" required>
+                <textarea placeholder="Instrucciones especiales (opcional)"></textarea>
+                <button type="submit" class="cta-button">Confirmar Orden 🔥</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
